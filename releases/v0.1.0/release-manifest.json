@@ -1,0 +1,583 @@
+{
+  "name": "Miyin Cursor (Crimson Air)",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-20T16:03:14Z",
+  "character_canvas": [
+    170,
+    170
+  ],
+  "unified_anchor": [
+    25,
+    25
+  ],
+  "character_pos": [
+    63,
+    53
+  ],
+  "max_step_jiffies": 7,
+  "embedded_sizes": [
+    128,
+    96,
+    64,
+    48,
+    32
+  ],
+  "static_only": false,
+  "editions": {
+    "character": {
+      "folder": "Miyin-CrimsonAir-v0.1.0",
+      "scheme_name": "Miyin Crimson Air v0.1.0",
+      "animated_cursors": {
+        "Normal Select.ani": {
+          "manifest_key": "01-normal-select",
+          "description": "自然四阶丝滑眨眼 + 左右耳交替弹性大晃耳",
+          "unique_frames": 14,
+          "steps": 49,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 4550,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 687888
+        },
+        "Help Select.ani": {
+          "manifest_key": "02-help-select",
+          "description": "好奇单耳大翘试探 + 自然四阶眨眼 + 轻盈回应晃耳",
+          "unique_frames": 12,
+          "steps": 32,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 2783,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 608056
+        },
+        "Work.ani": {
+          "manifest_key": "03-work",
+          "description": "专注半眯眼 + 警觉交替大晃耳 + 柔和眨眼",
+          "unique_frames": 11,
+          "steps": 25,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 2083,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 562452
+        },
+        "Busy.ani": {
+          "manifest_key": "04-busy",
+          "description": "等待呼吸感轻闭眼 + 左右耳交替思考翘动",
+          "unique_frames": 9,
+          "steps": 22,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 1850,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 434102
+        },
+        "Precision Select.ani": {
+          "manifest_key": "05-precision-select",
+          "description": "专注半睁盯屏 + 低频微缝眨眼 + 右耳弹性大晃（准星稳固）",
+          "unique_frames": 7,
+          "steps": 27,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 2533,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 327856
+        },
+        "Text Select.ani": {
+          "manifest_key": "06-text-select",
+          "description": "专注输入态：轻快双连眨眼 + 间歇单耳弹性轻翘（I 型光标稳固）",
+          "unique_frames": 8,
+          "steps": 36,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 3250,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 365722
+        },
+        "Handwriting.ani": {
+          "manifest_key": "07-handwriting",
+          "description": "专注手写半眯眼 + 柔和眨眼 + 左耳专注弹性轻晃（画笔稳固）",
+          "unique_frames": 7,
+          "steps": 23,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 2150,
+          "hotspot_170": [
+            25,
+            45
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 332506
+        },
+        "Unavailable.ani": {
+          "manifest_key": "08-unavailable",
+          "description": "傲娇鼓腮达咩态：双耳压低“飞机耳” + 嫌弃慢眨眼",
+          "unique_frames": 8,
+          "steps": 19,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 1867,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 393950
+        },
+        "Vertical Resize.ani": {
+          "manifest_key": "09-vertical-resize",
+          "description": "垂直调整态：双耳同步弹性轻翘 + 自然四阶眨眼",
+          "unique_frames": 8,
+          "steps": 21,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 1767,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 375580
+        },
+        "Horizontal Resize.ani": {
+          "manifest_key": "10-horizontal-resize",
+          "description": "水平调整态：左右耳交替横向弹性摆动 + 自然四阶眨眼",
+          "unique_frames": 8,
+          "steps": 21,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 1800,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 374148
+        },
+        "Diagonal Resize 1.ani": {
+          "manifest_key": "11-diagonal-resize-nw-se",
+          "description": "对角线 ↖↘ 调整态：左耳领先斜翘 + 轻快眨眼 + 右耳跟随",
+          "unique_frames": 8,
+          "steps": 19,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 1650,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 378442
+        },
+        "Diagonal Resize 2.ani": {
+          "manifest_key": "12-diagonal-resize-ne-sw",
+          "description": "对角线 ↗↙ 调整态：右耳领先斜翘 + 轻快眨眼 + 左耳跟随",
+          "unique_frames": 8,
+          "steps": 19,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 1650,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 379154
+        },
+        "Move.ani": {
+          "manifest_key": "13-move",
+          "description": "开心红晕闭眼 + 双耳大弹性欢快轻摇 + 左右轻颤",
+          "unique_frames": 7,
+          "steps": 14,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 1217,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 345726
+        },
+        "Alternate Select.ani": {
+          "manifest_key": "14-alternate-select",
+          "description": "候选选择态：自然四阶丝滑眨眼 + 左右耳交替大晃耳",
+          "unique_frames": 10,
+          "steps": 33,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 3100,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 475080
+        },
+        "Link.ani": {
+          "manifest_key": "15-link",
+          "description": "俏皮 Wink + 愉悦双耳同步大弹跳 + 单耳俏皮轻甩",
+          "unique_frames": 7,
+          "steps": 17,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 1533,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 336226
+        },
+        "Location Select.ani": {
+          "manifest_key": "16-location-select",
+          "description": "定位探索态：四阶丝滑眨眼 + 好奇双耳交替张望翘动",
+          "unique_frames": 10,
+          "steps": 26,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 2217,
+          "hotspot_170": [
+            25,
+            45
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 483190
+        },
+        "Person Select.ani": {
+          "manifest_key": "17-person-select",
+          "description": "温柔闭眼微笑 ↔ 闭眼红晕柔和渐变 + 双耳舒缓交替弹性轻颤",
+          "unique_frames": 9,
+          "steps": 26,
+          "max_step_jiffies": 7,
+          "total_duration_ms": 2450,
+          "hotspot_170": [
+            25,
+            25
+          ],
+          "sizes": [
+            128,
+            96,
+            64,
+            48,
+            32
+          ],
+          "bytes": 433088
+        }
+      },
+      "files": [
+        {
+          "file": "Alternate Select.ani",
+          "bytes": 475080,
+          "sha256": "541f7d36c7a0fa79d968014b19517b511d2a1ea0081cf80e93befa12a7690a9d"
+        },
+        {
+          "file": "Busy.ani",
+          "bytes": 434102,
+          "sha256": "6aa4167ed47da250585103ce597d3e00d7d731b13521a167696d457e1a68d956"
+        },
+        {
+          "file": "Diagonal Resize 1.ani",
+          "bytes": 378442,
+          "sha256": "851cd9e91b653aa7e0a8a8795df41e2fa577f951332b9db51707c823758241a8"
+        },
+        {
+          "file": "Diagonal Resize 2.ani",
+          "bytes": 379154,
+          "sha256": "91262fbd5efc962c6ed9b23240403f1a56208cd58375e7bb16ec02fd167eef46"
+        },
+        {
+          "file": "Handwriting.ani",
+          "bytes": 332506,
+          "sha256": "e3003f769ca2cedbc42f6c27788d36fb13f224e74188fad02255576037e107d8"
+        },
+        {
+          "file": "Help Select.ani",
+          "bytes": 608056,
+          "sha256": "5164350484aa3ccaaaf57dbf8b6eaa3bef62376e7b4de616422b8fc39a256dfc"
+        },
+        {
+          "file": "Horizontal Resize.ani",
+          "bytes": 374148,
+          "sha256": "2562ed69391fa58cccce92eb60d7b3398fded1ff9d6696d3527cb70d6924b256"
+        },
+        {
+          "file": "Link.ani",
+          "bytes": 336226,
+          "sha256": "8c03c8f532c6727655031a65acc889dda0d9991f8e1a2cf112d423dbc16ddc7f"
+        },
+        {
+          "file": "Location Select.ani",
+          "bytes": 483190,
+          "sha256": "4b9e2a046d5a3ebbefdfd9c93a2cd857f12aff965b3166826751ae0811877754"
+        },
+        {
+          "file": "Move.ani",
+          "bytes": 345726,
+          "sha256": "b38da8588824917a4eaa304c8ec95246ff8c9c83167c6fd41b64485071a3ba90"
+        },
+        {
+          "file": "Normal Select.ani",
+          "bytes": 687888,
+          "sha256": "2e1718dd415cc991e770b49ff88d50fe7c823be0e1ae8d81b8354b3650ed4ed7"
+        },
+        {
+          "file": "Person Select.ani",
+          "bytes": 433088,
+          "sha256": "272d8e9b2b2073a573d6d3fba606fd63d249c2f3a93d2b433e08d09972b02b75"
+        },
+        {
+          "file": "Precision Select.ani",
+          "bytes": 327856,
+          "sha256": "c7bb0f48448c699b422d186177bbe585db90e7a346e92e5a811f99f4f9a3e20e"
+        },
+        {
+          "file": "Text Select.ani",
+          "bytes": 365722,
+          "sha256": "b564b9e089d37284b6a6482e3c6261f442cc01392244781c8b89a6a2319bb1f3"
+        },
+        {
+          "file": "Unavailable.ani",
+          "bytes": 393950,
+          "sha256": "428314600fdceb3959ab304f7b674aa46d148b3830eecdef13bda34c7f5777b7"
+        },
+        {
+          "file": "Vertical Resize.ani",
+          "bytes": 375580,
+          "sha256": "4a3e2276d41e630f00ff91d343a512f5bf0bf480795e26877f81776e87c43330"
+        },
+        {
+          "file": "Work.ani",
+          "bytes": 562452,
+          "sha256": "a1fd6d172a1040462f5c563a568c936be9a9bf080b95edfde0bea71eb4e75330"
+        },
+        {
+          "file": "右键选择安装.inf",
+          "bytes": 3313,
+          "sha256": "9cf6c70472d2f7fd048803aa22f6efbece935568777c53c47c7a6313536fc587"
+        },
+        {
+          "file": "安装说明.txt",
+          "bytes": 2601,
+          "sha256": "e2ee15944eca7dfe5a6002e6d9c4bbe090923dec5dab586ef24bb665ceeaac41"
+        }
+      ]
+    },
+    "pure": {
+      "folder": "Miyin-CrimsonAir-Pure-v0.1.0",
+      "scheme_name": "Miyin Crimson Air Pure v0.1.0",
+      "animated_cursors": {},
+      "files": [
+        {
+          "file": "Alternate Select.cur",
+          "bytes": 136606,
+          "sha256": "905e060a96b987fcd172f8eb4f78b756c27c4be0f4470ea95ab3af484ecdcc82"
+        },
+        {
+          "file": "Busy.cur",
+          "bytes": 136606,
+          "sha256": "620f9bb04ca51423f368afc055e2bd1e4dcba3f7611e3fc5c79993759e3373ff"
+        },
+        {
+          "file": "Diagonal Resize 1.cur",
+          "bytes": 136606,
+          "sha256": "32d808ef0ecc7addba362efdf2593d2cf9d3d055ebc46bdf532d1fbb18f4c232"
+        },
+        {
+          "file": "Diagonal Resize 2.cur",
+          "bytes": 136606,
+          "sha256": "5ac583ad91f99ee6242c0eb46300691f11c8e4e54cbc3302ff239e8fa9285327"
+        },
+        {
+          "file": "Handwriting.cur",
+          "bytes": 136606,
+          "sha256": "a4f775569e2fb2f10860b4372c8c661f8c4e4ce7d2a60988044aacc8c18d320c"
+        },
+        {
+          "file": "Help Select.cur",
+          "bytes": 136606,
+          "sha256": "317ca1e08b841177ac6d6d49f7a153c1cec53735728189ee80e0e1d2ca8e4de2"
+        },
+        {
+          "file": "Horizontal Resize.cur",
+          "bytes": 136606,
+          "sha256": "b8344dc664a0c0509ce970c61818559259abb8413485c4f49af976a44f231ddd"
+        },
+        {
+          "file": "Link.cur",
+          "bytes": 136606,
+          "sha256": "ee7f7cb606c1876dbfaf324973e856b9922f0976d7a46f935b0503c8721d91a9"
+        },
+        {
+          "file": "Location Select.cur",
+          "bytes": 136606,
+          "sha256": "b941bb5b2219e0477590823827cbdf5126f017e15c99dab82e3d2e341455280c"
+        },
+        {
+          "file": "Move.cur",
+          "bytes": 136606,
+          "sha256": "fb540eb6d3433e2c95866a545db184f8692af87b54b5b8fff4fca0268eed05a1"
+        },
+        {
+          "file": "Normal Select.cur",
+          "bytes": 136606,
+          "sha256": "f0c419f3693b2333e50afb07bd170a5f1320468629b52af1d7235f463ba8f780"
+        },
+        {
+          "file": "Person Select.cur",
+          "bytes": 136606,
+          "sha256": "13d5d077fde7df31951d0c3445f784db85d23356f9e152521fb4b3605885f0ee"
+        },
+        {
+          "file": "Precision Select.cur",
+          "bytes": 136606,
+          "sha256": "dcb602b232cabfd3663565baa98d2e43b0da92a098500161cbd9334138d4a014"
+        },
+        {
+          "file": "Text Select.cur",
+          "bytes": 136606,
+          "sha256": "81467cab9f9e08f6da6d9481ed7c6f33eb34ffa78f171ffba3c3033696160b64"
+        },
+        {
+          "file": "Unavailable.cur",
+          "bytes": 136606,
+          "sha256": "3c208f7caf72998e69d790ef61c8a99c70122b25fad6e921622abd8ed1b6a19d"
+        },
+        {
+          "file": "Vertical Resize.cur",
+          "bytes": 136606,
+          "sha256": "7792e96aa97e31a32fc5a5205d3f57844660cf38b4b88636181c5a06366aff47"
+        },
+        {
+          "file": "Work.cur",
+          "bytes": 136606,
+          "sha256": "637792bb1537347f85cc0217be4de9bc698971485b0476cc225509f910650d96"
+        },
+        {
+          "file": "右键选择安装.inf",
+          "bytes": 3322,
+          "sha256": "aee0dc527beae99065595ef040bbb77ab42393ac1f3e46d48941187eb6b23a7c"
+        },
+        {
+          "file": "安装说明.txt",
+          "bytes": 2213,
+          "sha256": "c4b6776cad81ade73e2edbaedec484f96a2b41d9981add3c3d10a644c52444a7"
+        }
+      ]
+    }
+  },
+  "preview": {
+    "file": "Miyin-Cursor-v0.1.0-Preview.png",
+    "bytes": 399555,
+    "sha256": "5616132af6e87f05b35e5ad38e21f3b7ad044778e373f7305e8deeffa9b564bc"
+  },
+  "archive": {
+    "file": "Miyin-Cursor-v0.1.0.zip",
+    "bytes": 7867533,
+    "sha256": "5766964a970225e7a382acdc744aa4dc0fa2daa8c9795a035b25c5128e983fa9"
+  }
+}

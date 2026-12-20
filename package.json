@@ -1,0 +1,9 @@
+{
+  "name": "miyin-cursor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Miyin (弥音) Q-version pixel art Windows cursor pack & layered editable asset pipeline",
+  "dependencies": {
+    "ag-psd": "^34.2.6"
+  }
+}

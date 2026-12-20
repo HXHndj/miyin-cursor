@@ -1,0 +1,37 @@
+{
+  "source": "user-fixed ear layers + behind-head root color-fill",
+  "native_size": [
+    104,
+    114
+  ],
+  "canvas_1024_size": [
+    1024,
+    1024
+  ],
+  "embed_offset_1024": [
+    148,
+    113
+  ],
+  "scale_factor": 7,
+  "pivot_left_104": [
+    25,
+    25
+  ],
+  "pivot_right_104": [
+    78,
+    25
+  ],
+  "pivot_left_1024": [
+    323,
+    288
+  ],
+  "pivot_right_1024": [
+    694,
+    288
+  ],
+  "root_fill_added_px": {
+    "left": 685,
+    "right": 695
+  },
+  "zero_deg_diff_vs_user_fix": 0
+}

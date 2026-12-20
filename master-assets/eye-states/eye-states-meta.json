@@ -1,0 +1,50 @@
+{
+  "half-blink": {
+    "shift_1024": [
+      0,
+      0
+    ],
+    "changed_face_px": 1006,
+    "outside_drift_px": 0
+  },
+  "almost-closed": {
+    "shift_1024": [
+      0,
+      0
+    ],
+    "changed_face_px": 1050,
+    "outside_drift_px": 0
+  },
+  "closed": {
+    "shift_1024": [
+      0,
+      0
+    ],
+    "changed_face_px": 1179,
+    "outside_drift_px": 0
+  },
+  "closed-blush": {
+    "shift_1024": [
+      0,
+      0
+    ],
+    "changed_face_px": 1011,
+    "outside_drift_px": 0
+  },
+  "wink": {
+    "shift_1024": [
+      0,
+      0
+    ],
+    "changed_face_px": 474,
+    "outside_drift_px": 0
+  },
+  "pout": {
+    "shift_1024": [
+      0,
+      0
+    ],
+    "changed_face_px": 1192,
+    "outside_drift_px": 0
+  }
+}

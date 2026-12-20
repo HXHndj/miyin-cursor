@@ -1,0 +1,62 @@
+{
+  "name": "CrimsonAir-15-link",
+  "size": 64,
+  "palette": [
+    "#232640",
+    "#740E28",
+    "#960F30",
+    "#B81836",
+    "#CE193D",
+    "#E82A4A",
+    "#F84762",
+    "#FF768E",
+    "#FF9DAF",
+    "#FFD6E0",
+    "#FFFFFF",
+    "#FFF8EE",
+    "#FFE9C7",
+    "#FFE697",
+    "#F7D47A",
+    "#EEB453",
+    "#D99B38",
+    "#B57024",
+    "#864319",
+    "#D9AF84"
+  ],
+  "layers": [
+    {
+      "id": "e431e092f3be",
+      "name": "描边",
+      "locked": false,
+      "visible": true,
+      "opacity": 1,
+      "ref": false,
+      "group": "",
+      "file": "layers/e723c48f708140d01d17cc81594f28f5e075adf4d815f0ad5bce7268b32f41f9.png"
+    },
+    {
+      "id": "8e48a7556097",
+      "name": "绯红",
+      "locked": false,
+      "visible": true,
+      "opacity": 1,
+      "ref": false,
+      "group": "",
+      "file": "layers/ecfef44945708d474806eac2c8dc399b0a7336b4ae2ff2b712662868a657251a.png"
+    },
+    {
+      "id": "540433a6f078",
+      "name": "珍珠与金边",
+      "locked": false,
+      "visible": true,
+      "opacity": 1,
+      "ref": false,
+      "group": "",
+      "file": "layers/db9a11845c0290f43cfb863166f2535331aaeff23e932dc39251be93c2a09dba.png"
+    }
+  ],
+  "hotspot": [
+    25,
+    10
+  ]
+}

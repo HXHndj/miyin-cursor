@@ -1,0 +1,308 @@
+{
+  "01-normal-select": {
+    "project": "CrimsonAir-01-normal-select",
+    "hotspot": [
+      7,
+      9
+    ],
+    "character_hotspot": [
+      14,
+      14
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "02-help-select": {
+    "project": "CrimsonAir-02-help-select",
+    "hotspot": [
+      7,
+      9
+    ],
+    "character_hotspot": [
+      14,
+      14
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "03-work": {
+    "project": "CrimsonAir-03-work",
+    "hotspot": [
+      7,
+      9
+    ],
+    "character_hotspot": [
+      14,
+      14
+    ],
+    "eye": "half-blink",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "04-busy": {
+    "project": "CrimsonAir-04-busy",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "almost-closed",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "05-precision-select": {
+    "project": "CrimsonAir-05-precision-select",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "half-blink",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "06-text-select": {
+    "project": "CrimsonAir-06-text-select",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "07-handwriting": {
+    "project": "CrimsonAir-07-handwriting",
+    "hotspot": [
+      12,
+      52
+    ],
+    "character_hotspot": [
+      12,
+      46
+    ],
+    "eye": "half-blink",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "08-unavailable": {
+    "project": "CrimsonAir-08-unavailable",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "pout",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "09-vertical-resize": {
+    "project": "CrimsonAir-09-vertical-resize",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "10-horizontal-resize": {
+    "project": "CrimsonAir-10-horizontal-resize",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "11-diagonal-resize-nw-se": {
+    "project": "CrimsonAir-11-diagonal-resize-nw-se",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "12-diagonal-resize-ne-sw": {
+    "project": "CrimsonAir-12-diagonal-resize-ne-sw",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "13-move": {
+    "project": "CrimsonAir-13-move",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "closed-blush",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "14-alternate-select": {
+    "project": "CrimsonAir-14-alternate-select",
+    "hotspot": [
+      31,
+      10
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "15-link": {
+    "project": "CrimsonAir-15-link",
+    "hotspot": [
+      25,
+      10
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "wink",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "16-location-select": {
+    "project": "CrimsonAir-16-location-select",
+    "hotspot": [
+      32,
+      52
+    ],
+    "character_hotspot": [
+      25,
+      46
+    ],
+    "eye": "open",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  },
+  "17-person-select": {
+    "project": "CrimsonAir-17-person-select",
+    "hotspot": [
+      31,
+      31
+    ],
+    "character_hotspot": [
+      25,
+      25
+    ],
+    "eye": "closed",
+    "scale": 64,
+    "layers": [
+      "描边",
+      "绯红",
+      "珍珠与金边"
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "canvas": [
+    164,
+    164
+  ],
+  "char_pos": [
+    56,
+    46
+  ],
+  "unified_anchor": [
+    25,
+    25
+  ],
+  "cursors": {
+    "01-normal-select": {
+      "label": "01 Normal",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/01-normal-select_164.png",
+      "composed_png": "assets/composed/01-normal-select_164.png"
+    },
+    "02-help-select": {
+      "label": "02 Help",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/02-help-select_164.png",
+      "composed_png": "assets/composed/02-help-select_164.png"
+    },
+    "03-work": {
+      "label": "03 Work",
+      "eye_state": "half-blink",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/03-work_164.png",
+      "composed_png": "assets/composed/03-work_164.png"
+    },
+    "04-busy": {
+      "label": "04 Busy",
+      "eye_state": "almost-closed",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/04-busy_164.png",
+      "composed_png": "assets/composed/04-busy_164.png"
+    },
+    "05-precision-select": {
+      "label": "05 Precision",
+      "eye_state": "half-blink",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/05-precision-select_164.png",
+      "composed_png": "assets/composed/05-precision-select_164.png"
+    },
+    "06-text-select": {
+      "label": "06 Text",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/06-text-select_164.png",
+      "composed_png": "assets/composed/06-text-select_164.png"
+    },
+    "07-handwriting": {
+      "label": "07 Handwriting",
+      "eye_state": "half-blink",
+      "hotspot_164": [
+        25,
+        39
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/07-handwriting_164.png",
+      "composed_png": "assets/composed/07-handwriting_164.png"
+    },
+    "08-unavailable": {
+      "label": "08 Unavailable",
+      "eye_state": "pout",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/08-unavailable_164.png",
+      "composed_png": "assets/composed/08-unavailable_164.png"
+    },
+    "09-vertical-resize": {
+      "label": "09 Vertical",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/09-vertical-resize_164.png",
+      "composed_png": "assets/composed/09-vertical-resize_164.png"
+    },
+    "10-horizontal-resize": {
+      "label": "10 Horizontal",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/10-horizontal-resize_164.png",
+      "composed_png": "assets/composed/10-horizontal-resize_164.png"
+    },
+    "11-diagonal-resize-nw-se": {
+      "label": "11 Diag NW-SE",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/11-diagonal-resize-nw-se_164.png",
+      "composed_png": "assets/composed/11-diagonal-resize-nw-se_164.png"
+    },
+    "12-diagonal-resize-ne-sw": {
+      "label": "12 Diag NE-SW",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/12-diagonal-resize-ne-sw_164.png",
+      "composed_png": "assets/composed/12-diagonal-resize-ne-sw_164.png"
+    },
+    "13-move": {
+      "label": "13 Move",
+      "eye_state": "closed-blush",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/13-move_164.png",
+      "composed_png": "assets/composed/13-move_164.png"
+    },
+    "14-alternate-select": {
+      "label": "14 Alternate",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/14-alternate-select_164.png",
+      "composed_png": "assets/composed/14-alternate-select_164.png"
+    },
+    "15-link": {
+      "label": "15 Link",
+      "eye_state": "wink",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/15-link_164.png",
+      "composed_png": "assets/composed/15-link_164.png"
+    },
+    "16-location-select": {
+      "label": "16 Location",
+      "eye_state": "open",
+      "hotspot_164": [
+        25,
+        44
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/16-location-select_164.png",
+      "composed_png": "assets/composed/16-location-select_164.png"
+    },
+    "17-person-select": {
+      "label": "17 Person",
+      "eye_state": "closed",
+      "hotspot_164": [
+        25,
+        25
+      ],
+      "overlap_px": 0,
+      "symbol_png": "assets/symbols/17-person-select_164.png",
+      "composed_png": "assets/composed/17-person-select_164.png"
+    }
+  }
+}

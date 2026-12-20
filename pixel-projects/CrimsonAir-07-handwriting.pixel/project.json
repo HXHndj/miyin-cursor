@@ -1,0 +1,62 @@
+{
+  "name": "CrimsonAir-07-handwriting",
+  "size": 64,
+  "palette": [
+    "#232640",
+    "#740E28",
+    "#960F30",
+    "#B81836",
+    "#CE193D",
+    "#E82A4A",
+    "#F84762",
+    "#FF768E",
+    "#FF9DAF",
+    "#FFD6E0",
+    "#FFFFFF",
+    "#FFF8EE",
+    "#FFE9C7",
+    "#FFE697",
+    "#F7D47A",
+    "#EEB453",
+    "#D99B38",
+    "#B57024",
+    "#864319",
+    "#D9AF84"
+  ],
+  "layers": [
+    {
+      "id": "cdc7f2a0f00c",
+      "name": "描边",
+      "locked": false,
+      "visible": true,
+      "opacity": 1,
+      "ref": false,
+      "group": "",
+      "file": "layers/4ddfe19fab7b4191a2e1a50f8b437bd7b2cdba1ccd382fc084045099e50abc73.png"
+    },
+    {
+      "id": "dc8f5d8fd2df",
+      "name": "绯红",
+      "locked": false,
+      "visible": true,
+      "opacity": 1,
+      "ref": false,
+      "group": "",
+      "file": "layers/977693b939ad31b3ed0f4c93d5e18de268638cc73aac45b73630c0532df155e8.png"
+    },
+    {
+      "id": "d9b039254f3a",
+      "name": "珍珠与金边",
+      "locked": false,
+      "visible": true,
+      "opacity": 1,
+      "ref": false,
+      "group": "",
+      "file": "layers/52c61287ae277bd647eef3c40ed646639ea08d1aa639eba9b5845f2a1b241448.png"
+    }
+  ],
+  "hotspot": [
+    12,
+    52
+  ]
+}
